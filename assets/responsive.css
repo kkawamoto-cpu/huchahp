@@ -1,0 +1,45 @@
+/* ===== Hucha — responsive overrides (mobile / tablet) ===== */
+
+/* --- Header: desktop nav vs. mobile burger menu --- */
+@media (min-width: 901px) {
+  [data-burger] { display: none !important; }
+  [data-mobile-menu] { display: none !important; }
+}
+@media (max-width: 900px) {
+  [data-desktop-nav] { display: none !important; }
+  [data-burger] { display: inline-flex !important; }
+  [data-site-header] > div { padding-left: 20px !important; padding-right: 20px !important; }
+}
+
+/* --- Section gutters on small screens --- */
+@media (max-width: 860px) {
+  [data-i18n-root] > section { padding-left: 22px !important; padding-right: 22px !important; }
+}
+
+/* --- Tablet: 4-up grids become 2-up --- */
+@media (max-width: 1024px) {
+  [data-r="g4"] { grid-template-columns: repeat(2, 1fr) !important; }
+}
+
+/* --- Phone / small tablet portrait --- */
+@media (max-width: 860px) {
+  [data-r="two"] { grid-template-columns: 1fr !important; gap: 34px !important; }
+  [data-r="g3"]  { grid-template-columns: 1fr !important; }
+  [data-r="g4"]  { grid-template-columns: repeat(2, 1fr) !important; }
+  [data-r="kv"]  { grid-template-columns: 1fr !important; gap: 4px !important; padding: 16px 4px !important; }
+  [data-r="form2"] { grid-template-columns: 1fr !important; gap: 18px !important; }
+  [data-r="newsrow"] {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px !important;
+    padding-top: 22px !important;
+    padding-bottom: 22px !important;
+  }
+  [data-r="newsrow"] [data-ar] { display: none !important; }
+}
+
+/* --- Small phones --- */
+@media (max-width: 560px) {
+  [data-r="g4"] { grid-template-columns: 1fr !important; }
+}

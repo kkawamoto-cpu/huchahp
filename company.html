@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>会社概要 | 株式会社Hucha</title>
+  <meta name="description" content="株式会社Huchaへのお問い合わせ。事業の悩み、相続・決算対策、営業・広告・財務のご相談まで。お気軽にお問い合わせください。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/responsive.css">
+  <script src="assets/i18n.js"></script>
+  <style>
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;}
+    ::selection{background:#004e91;color:#fff;}
+  </style>
+</head>
+<body data-active="company">
+<div data-i18n-root="1" style="font-family:'Zen Kaku Gothic New',sans-serif;color:#221815;background:#ffffff;-webkit-font-smoothing:antialiased;line-height:1.85;overflow-x:hidden;">
+
+  <!-- ===== SITE HEADER ===== -->
+  <header data-site-header="1" style="position:fixed;top:0;left:0;right:0;z-index:100;transition:background .35s ease,border-color .35s ease,backdrop-filter .35s ease;background:transparent;border-bottom:1px solid transparent;font-family:'Zen Kaku Gothic New',sans-serif;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+      <a href="index.html" style="text-decoration:none;display:flex;align-items:center;">
+        <img src="assets/logo-white.png" alt="Hucha" style="height:30px;width:auto;display:block;">
+      </a>
+      <nav data-desktop-nav="1" style="display:flex;align-items:center;gap:19px;">
+        <a data-nav="about" href="about.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">会社案内</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">About</span></a>
+        <a data-nav="services" href="services.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">事業内容</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Services</span></a>
+        <a data-nav="member" href="member.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">メンバー</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Member</span></a>
+        <a data-nav="news" href="news.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">ニュース</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">News</span></a>
+        <a data-nav="partner" href="partner.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">パートナー募集</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Partner</span></a>
+        <a data-nav="company" href="company.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">会社概要</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Company</span></a>
+        <a data-nav="contact" href="contact.html" style="font-size:13.5px;letter-spacing:0.06em;color:#fff;background:#004e91;padding:11px 20px;border-radius:1px;text-decoration:none;white-space:nowrap;" onMouseOver="this.style.background='#0061b3'" onMouseOut="this.style.background='#004e91'"><span data-lang="ja">お問い合わせ</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;letter-spacing:0.1em;">Contact</span></a>
+        <div style="display:flex;align-items:center;gap:7px;padding-left:6px;border-left:1px solid rgba(255,255,255,0.22);margin-left:2px;">
+          <button data-lang-btn="ja" type="button" style="background:none;border:none;cursor:pointer;font-family:'Zen Kaku Gothic New',sans-serif;font-size:12.5px;letter-spacing:0.04em;color:rgba(255,255,255,0.55);padding:2px 2px;">JA</button>
+          <span style="color:rgba(255,255,255,0.3);font-size:11px;">/</span>
+          <button data-lang-btn="en" type="button" style="background:none;border:none;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;letter-spacing:0.06em;color:rgba(255,255,255,0.55);padding:2px 2px;">EN</button>
+        </div>
+      </nav>
+      <button data-burger="1" type="button" aria-label="メニュー" style="display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;width:44px;height:44px;background:none;border:none;cursor:pointer;padding:0;">
+        <span data-bl="1" style="display:block;width:26px;height:2px;background:#fff;transition:transform .3s ease,opacity .3s ease;"></span>
+        <span data-bl="2" style="display:block;width:26px;height:2px;background:#fff;transition:transform .3s ease,opacity .3s ease;"></span>
+        <span data-bl="3" style="display:block;width:26px;height:2px;background:#fff;transition:transform .3s ease,opacity .3s ease;"></span>
+      </button>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div data-mobile-menu="1" style="display:none;position:fixed;inset:0;z-index:99;background:rgba(6,7,12,0.98);backdrop-filter:blur(10px);flex-direction:column;padding:104px 26px 44px;overflow-y:auto;font-family:'Zen Kaku Gothic New',sans-serif;">
+      <a data-mlink="1" href="about.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">会社案内</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">About</span></a>
+      <a data-mlink="1" href="services.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">事業内容</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Services</span></a>
+      <a data-mlink="1" href="member.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">メンバー</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Member</span></a>
+      <a data-mlink="1" href="news.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">ニュース</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">News</span></a>
+      <a data-mlink="1" href="partner.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">パートナー募集</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Partner</span></a>
+      <a data-mlink="1" href="company.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">会社概要</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Company</span></a>
+      <a data-mlink="1" href="contact.html" style="margin-top:28px;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;color:#fff;background:#004e91;padding:17px 28px;border-radius:1px;font-size:16px;letter-spacing:0.06em;"><span data-lang="ja">お問い合わせ</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Contact</span><span style="font-size:17px;">→</span></a>
+      <div style="display:flex;align-items:center;gap:12px;margin-top:30px;">
+        <button data-lang-btn="ja" type="button" style="background:none;border:none;cursor:pointer;font-family:'Zen Kaku Gothic New',sans-serif;font-size:15px;letter-spacing:0.04em;color:rgba(255,255,255,0.55);padding:4px 4px;">JA</button>
+        <span style="color:rgba(255,255,255,0.3);">/</span>
+        <button data-lang-btn="en" type="button" style="background:none;border:none;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;font-size:16px;letter-spacing:0.06em;color:rgba(255,255,255,0.55);padding:4px 4px;">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section style="position:relative;min-height:54vh;display:flex;align-items:flex-end;background:#06070c;background-image:radial-gradient(60% 80% at 18% 10%,rgba(0,78,145,0.42) 0%,transparent 55%),radial-gradient(52% 70% at 90% 90%,rgba(190,175,193,0.2) 0%,transparent 55%),linear-gradient(180deg,#0a0b12 0%,#120c10 60%,#000000 100%);color:#fff;overflow:hidden;">
+    <div style="position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(190,175,193,0.5) 1px,transparent 1.4px);background-size:46px 46px;opacity:0.1;"></div>
+    <div style="position:relative;max-width:1280px;width:100%;margin:0 auto;padding:150px 32px 70px;">
+      <div style="display:flex;align-items:baseline;gap:18px;">
+        <span style="font-family:'Zen Kaku Gothic New',sans-serif;font-weight:800;font-size:clamp(44px,5.2vw,76px);color:#fff;line-height:1;">会社概要</span>
+        <span style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.24em;color:#beafc1;">— COMPANY</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW TABLE -->
+  <section style="max-width:1280px;margin:0 auto;padding:120px 32px 96px;">
+    <div data-reveal="1" data-r="two" style="display:grid;grid-template-columns:0.8fr 1.4fr;gap:64px;align-items:start;">
+      <div>
+        <div style="font-family:'Hanken Grotesk',sans-serif;font-size:13px;letter-spacing:0.2em;color:#9a8fa0;">CORPORATE PROFILE</div>
+        <h2 style="margin:18px 0 0;font-size:clamp(26px,3vw,38px);font-weight:800;line-height:1.4;">株式会社Hucha</h2>
+        <div style="width:54px;height:2px;background:#004e91;margin-top:24px;"></div>
+        <p style="margin:28px 0 0;font-size:14.5px;color:#56524f;line-height:2;"><span data-lang="ja">スペイン語で「貯金箱」を意味するHucha。金銭と信用を貯蓄し、次世代のビジネスを後押しする会社を目指しています。</span><span data-lang="en" style="display:none;">Hucha — "piggy bank" in Spanish. We save money and trust alike, aiming to propel the next generation of business.</span></p>
+      </div>
+      <div style="border-top:2px solid #221815;">
+        <div data-r="kv" style="display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 4px;border-bottom:1px solid #e6ebf2;">
+          <div style="font-size:13.5px;font-weight:700;color:#221815;letter-spacing:0.04em;"><span data-lang="ja">会社名</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Company</span></div>
+          <div style="font-size:14.5px;color:#43403c;line-height:1.9;white-space:pre-line;"><span data-lang="ja">株式会社Hucha</span><span data-lang="en" style="display:none;">Hucha Inc.</span></div>
+        </div>
+        <div data-r="kv" style="display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 4px;border-bottom:1px solid #e6ebf2;">
+          <div style="font-size:13.5px;font-weight:700;color:#221815;letter-spacing:0.04em;"><span data-lang="ja">本社</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Head Office</span></div>
+          <div style="font-size:14.5px;color:#43403c;line-height:1.9;white-space:pre-line;"><span data-lang="ja">大阪府大阪市中央区南船場2-6-21 グランビルド心斎橋6F</span><span data-lang="en" style="display:none;">6F Granbuild Shinsaibashi, 2-6-21 Minamisemba, Chuo-ku, Osaka</span></div>
+        </div>
+        <div data-r="kv" style="display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 4px;border-bottom:1px solid #e6ebf2;">
+          <div style="font-size:13.5px;font-weight:700;color:#221815;letter-spacing:0.04em;"><span data-lang="ja">代表取締役社長</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">President &amp; CEO</span></div>
+          <div style="font-size:14.5px;color:#43403c;line-height:1.9;white-space:pre-line;"><span data-lang="ja">前田 祐樹</span><span data-lang="en" style="display:none;">Yuki Maeda</span></div>
+        </div>
+        <div data-r="kv" style="display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 4px;border-bottom:1px solid #e6ebf2;">
+          <div style="font-size:13.5px;font-weight:700;color:#221815;letter-spacing:0.04em;"><span data-lang="ja">取締役副社長</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Vice President</span></div>
+          <div style="font-size:14.5px;color:#43403c;line-height:1.9;white-space:pre-line;"><span data-lang="ja">川本 航平</span><span data-lang="en" style="display:none;">Kohei Kawamoto</span></div>
+        </div>
+        <div data-r="kv" style="display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 4px;border-bottom:1px solid #e6ebf2;">
+          <div style="font-size:13.5px;font-weight:700;color:#221815;letter-spacing:0.04em;"><span data-lang="ja">資本金</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Capital</span></div>
+          <div style="font-size:14.5px;color:#43403c;line-height:1.9;white-space:pre-line;"><span data-lang="ja">1,500万円（グループ会社含む）</span><span data-lang="en" style="display:none;">¥15M (incl. group companies)</span></div>
+        </div>
+        <div data-r="kv" style="display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 4px;border-bottom:1px solid #e6ebf2;">
+          <div style="font-size:13.5px;font-weight:700;color:#221815;letter-spacing:0.04em;"><span data-lang="ja">事業内容</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Business</span></div>
+          <div style="font-size:14.5px;color:#43403c;line-height:1.9;white-space:pre-line;"><span data-lang="ja">・成果報酬型 営業支援
+・成果報酬型 広告運用
+・成果報酬型 戦略財務
+・AI・DX研修</span><span data-lang="en" style="display:none;">· Performance-based sales support
+· Performance-based ad operation
+· Performance-based strategic finance
+· AI &amp; DX training</span></div>
+        </div>
+        <div data-r="kv" style="display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 4px;border-bottom:1px solid #e6ebf2;">
+          <div style="font-size:13.5px;font-weight:700;color:#221815;letter-spacing:0.04em;"><span data-lang="ja">継続取引社数</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Ongoing clients</span></div>
+          <div style="font-size:14.5px;color:#43403c;line-height:1.9;white-space:pre-line;"><span data-lang="ja">50社（うち上場企業10社）</span><span data-lang="en" style="display:none;">50 companies (10 listed)</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESS -->
+  <section style="background:#f4f7fb;border-top:1px solid #e6ebf2;border-bottom:1px solid #e6ebf2;">
+    <div style="max-width:1280px;margin:0 auto;padding:104px 32px;">
+      <div data-reveal="1" style="display:flex;align-items:baseline;gap:16px;">
+        <span style="font-family:'Zen Kaku Gothic New',sans-serif;font-weight:800;font-size:clamp(34px,4vw,52px);color:#221815;line-height:1;">所在地</span>
+        <span style="font-family:'Hanken Grotesk',sans-serif;font-size:13px;letter-spacing:0.2em;color:#9a8fa0;">— ACCESS</span>
+      </div>
+      <div data-r="two" style="display:grid;grid-template-columns:1.3fr 1fr;gap:30px;margin-top:36px;align-items:stretch;">
+        <div style="background:#fff;border:1px solid #e6ebf2;overflow:hidden;">
+          <iframe title="大阪本社" src="https://maps.google.com/maps?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%97%E8%88%B9%E5%A0%B42-6-21&output=embed" style="width:100%;height:340px;border:0;display:block;filter:grayscale(0.35);" loading="lazy"></iframe>
+        </div>
+        <div style="background:#fff;border:1px solid #e6ebf2;padding:38px 36px;display:flex;flex-direction:column;justify-content:center;">
+          <div style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:0.14em;color:#004e91;">OSAKA HQ</div>
+          <div style="margin-top:10px;font-size:22px;font-weight:700;"><span data-lang="ja">大阪本社</span><span data-lang="en" style="display:none;">Osaka Head Office</span></div>
+          <div style="margin-top:12px;font-size:14.5px;color:#56524f;line-height:1.95;"><span data-lang="ja">〒542-0081<br>大阪府大阪市中央区南船場2-6-21<br>グランビルド心斎橋6F</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">542-0081<br>6F Granbuild Shinsaibashi,<br>2-6-21 Minamisemba, Chuo-ku, Osaka</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="position:relative;background:#000000;background-image:radial-gradient(70% 120% at 50% 0%,rgba(0,78,145,0.5) 0%,transparent 60%),radial-gradient(60% 100% at 80% 100%,rgba(190,175,193,0.24) 0%,transparent 60%),linear-gradient(160deg,#0c1020 0%,#000000 80%);color:#fff;overflow:hidden;">
+    <div style="max-width:1280px;margin:0 auto;padding:120px 32px;text-align:center;">
+      <div data-reveal="1" style="max-width:680px;margin:0 auto;">
+        <div style="font-family:'Zen Kaku Gothic New',sans-serif;font-weight:800;font-size:clamp(30px,4vw,52px);color:#fff;line-height:1.25;"><span data-lang="ja">お気軽にお問い合わせください。</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Feel free to get in touch.</span></div>
+        <a href="contact.html" style="display:inline-flex;align-items:center;gap:12px;margin-top:34px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.08em;color:#fff;background:#004e91;padding:18px 46px;border-radius:1px;text-decoration:none;" onMouseOver="this.style.background='#0061b3'" onMouseOut="this.style.background='#004e91'">CONTACT <span style="font-size:17px;">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SITE FOOTER ===== -->
+  <footer style="background:#000000;color:#9a948f;font-family:'Zen Kaku Gothic New',sans-serif;">
+    <div style="max-width:1280px;margin:0 auto;padding:74px 32px 40px;">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:48px;border-bottom:1px solid #221815;padding-bottom:44px;">
+        <div style="max-width:360px;">
+          <img src="assets/logo-white.png" alt="Hucha" style="height:34px;width:auto;display:block;">
+          <p style="margin:18px 0 0;font-size:13.5px;color:#7e7872;line-height:1.95;"><span data-lang="ja">常に、経営者の影武者であること。<br>成果報酬型で事業成功を伴走支援します。</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:14.5px;">Always the strategist in the shadows of management — performance-based partners committed to your success.</span></p>
+          <a href="contact.html" style="display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:13.5px;letter-spacing:0.04em;color:#fff;border:1px solid #3a3330;padding:12px 24px;border-radius:1px;text-decoration:none;" onMouseOver="this.style.borderColor='#004e91';this.style.background='#004e91'" onMouseOut="this.style.borderColor='#3a3330';this.style.background='transparent'"><span data-lang="ja">お問い合わせ →</span><span data-lang="en" style="display:none;">Contact →</span></a>
+        </div>
+        <div style="display:flex;gap:56px;flex-wrap:wrap;">
+          <div>
+            <div style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:#beafc1;letter-spacing:0.18em;margin-bottom:16px;">SITEMAP</div>
+            <div style="display:flex;flex-direction:column;gap:11px;">
+              <a href="index.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">ホーム</span><span data-lang="en" style="display:none;">Home</span></a>
+              <a href="about.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">会社案内</span><span data-lang="en" style="display:none;">About</span></a>
+              <a href="services.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">事業内容</span><span data-lang="en" style="display:none;">Services</span></a>
+              <a href="member.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">メンバー</span><span data-lang="en" style="display:none;">Member</span></a>
+              <a href="news.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">ニュース</span><span data-lang="en" style="display:none;">News</span></a>
+            </div>
+          </div>
+          <div>
+            <div style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:#beafc1;letter-spacing:0.18em;margin-bottom:16px;">&nbsp;</div>
+            <div style="display:flex;flex-direction:column;gap:11px;">
+              <a href="partner.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">パートナー募集</span><span data-lang="en" style="display:none;">Partner</span></a>
+              <a href="company.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">会社概要</span><span data-lang="en" style="display:none;">Company</span></a>
+              <a href="contact.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">お問い合わせ</span><span data-lang="en" style="display:none;">Contact</span></a>
+              <a href="privacy.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">プライバシーポリシー</span><span data-lang="en" style="display:none;">Privacy</span></a>
+            </div>
+          </div>
+          <div>
+            <div style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:#beafc1;letter-spacing:0.18em;margin-bottom:16px;">OFFICE</div>
+            <div style="font-size:13px;line-height:2.1;color:#b6b0aa;"><span data-lang="ja">大阪本社 ／ 心斎橋<br>大阪市中央区南船場2-6-21<br>グランビルド心斎橋6F</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Osaka HQ / Shinsaibashi<br>6F Granbuild Shinsaibashi,<br>2-6-21 Minamisemba, Chuo-ku, Osaka</span></div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:26px;font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:#5f5a55;letter-spacing:0.04em;">© 2026 株式会社Hucha. All rights reserved.</div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
