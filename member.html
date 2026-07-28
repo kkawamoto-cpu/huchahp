@@ -4,200 +4,192 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>メンバー | 株式会社Hucha</title>
-  <meta name="description" content="株式会社Huchaへのお問い合わせ。事業の悩み、相続・決算対策、営業・広告・財務のご相談まで。お気軽にお問い合わせください。">
-
+  <meta name="description" content="株式会社Huchaの経営陣と顧問。資金調達・M&amp;A・営業・経営の最前線を歩んできた参謀たちをご紹介します。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700;800&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/responsive.css">
   <script src="assets/i18n.js"></script>
-  <style>
-    *{box-sizing:border-box;}
-    html{scroll-behavior:smooth;}
-    body{margin:0;}
-    ::selection{background:#004e91;color:#fff;}
-  </style>
 </head>
 <body data-active="member">
-<div data-i18n-root="1" style="font-family:'Zen Kaku Gothic New',sans-serif;color:#221815;background:#ffffff;-webkit-font-smoothing:antialiased;line-height:1.85;overflow-x:hidden;">
+<div class="page" data-i18n-root="1">
 
   <!-- ===== SITE HEADER ===== -->
-  <header data-site-header="1" style="position:fixed;top:0;left:0;right:0;z-index:100;transition:background .35s ease,border-color .35s ease,backdrop-filter .35s ease;background:transparent;border-bottom:1px solid transparent;font-family:'Zen Kaku Gothic New',sans-serif;">
-    <div style="max-width:1280px;margin:0 auto;padding:0 32px;height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
-      <a href="index.html" style="text-decoration:none;display:flex;align-items:center;">
-        <img src="assets/logo-white.png" alt="Hucha" style="height:30px;width:auto;display:block;">
-      </a>
-      <nav data-desktop-nav="1" style="display:flex;align-items:center;gap:19px;">
-        <a data-nav="about" href="about.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">会社案内</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">About</span></a>
-        <a data-nav="services" href="services.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">事業内容</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Services</span></a>
-        <a data-nav="member" href="member.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">メンバー</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Member</span></a>
-        <a data-nav="news" href="news.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">ニュース</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">News</span></a>
-        <a data-nav="partner" href="partner.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">パートナー募集</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Partner</span></a>
-        <a data-nav="company" href="company.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">会社概要</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Company</span></a>
-        <a data-nav="downloads" href="downloads.html" style="position:relative;font-size:14px;letter-spacing:0.08em;color:rgba(255,255,255,0.82);text-decoration:none;padding-bottom:4px;white-space:nowrap;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color=this.getAttribute('data-on')||'rgba(255,255,255,0.82)'"><span data-lang="ja">資料</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:15px;letter-spacing:0.1em;">Downloads</span></a>
-        <a data-nav="contact" href="contact.html" style="font-size:13.5px;letter-spacing:0.06em;color:#fff;background:#004e91;padding:11px 20px;border-radius:1px;text-decoration:none;white-space:nowrap;" onMouseOver="this.style.background='#0061b3'" onMouseOut="this.style.background='#004e91'"><span data-lang="ja">お問い合わせ</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;letter-spacing:0.1em;">Contact</span></a>
-        <div style="display:flex;align-items:center;gap:7px;padding-left:6px;border-left:1px solid rgba(255,255,255,0.22);margin-left:2px;">
-          <button data-lang-btn="ja" type="button" style="background:none;border:none;cursor:pointer;font-family:'Zen Kaku Gothic New',sans-serif;font-size:12.5px;letter-spacing:0.04em;color:rgba(255,255,255,0.55);padding:2px 2px;">JA</button>
-          <span style="color:rgba(255,255,255,0.3);font-size:11px;">/</span>
-          <button data-lang-btn="en" type="button" style="background:none;border:none;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;letter-spacing:0.06em;color:rgba(255,255,255,0.55);padding:2px 2px;">EN</button>
+  <header class="hd" data-site-header="1">
+    <div class="hd__inner">
+      <a href="index.html" class="hd__logo"><img src="assets/logo-dark.png" alt="Hucha"></a>
+      <nav class="hd__nav" data-desktop-nav="1">
+        <a class="hd__link" data-nav="about" href="about.html"><span data-lang="ja">会社案内</span><span class="en" data-lang="en" style="display:none;">About</span></a>
+        <a class="hd__link" data-nav="services" href="services.html"><span data-lang="ja">事業内容</span><span class="en" data-lang="en" style="display:none;">Services</span></a>
+        <a class="hd__link" data-nav="member" href="member.html"><span data-lang="ja">メンバー</span><span class="en" data-lang="en" style="display:none;">Member</span></a>
+        <a class="hd__link" data-nav="news" href="news.html"><span data-lang="ja">ニュース</span><span class="en" data-lang="en" style="display:none;">News</span></a>
+        <a class="hd__link" data-nav="partner" href="partner.html"><span data-lang="ja">パートナー募集</span><span class="en" data-lang="en" style="display:none;">Partner</span></a>
+        <a class="hd__link" data-nav="company" href="company.html"><span data-lang="ja">会社概要</span><span class="en" data-lang="en" style="display:none;">Company</span></a>
+        <a class="hd__link" data-nav="downloads" href="downloads.html"><span data-lang="ja">資料</span><span class="en" data-lang="en" style="display:none;">Downloads</span></a>
+        <a class="hd__cta" data-nav="contact" href="contact.html"><span data-lang="ja">お問い合わせ</span><span class="en" data-lang="en" style="display:none;">Contact</span></a>
+        <div class="hd__lang">
+          <button data-lang-btn="ja" type="button">JA</button><span class="sep">/</span><button data-lang-btn="en" type="button">EN</button>
         </div>
       </nav>
-      <button data-burger="1" type="button" aria-label="メニュー" style="display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;width:44px;height:44px;background:none;border:none;cursor:pointer;padding:0;">
-        <span data-bl="1" style="display:block;width:26px;height:2px;background:#fff;transition:transform .3s ease,opacity .3s ease;"></span>
-        <span data-bl="2" style="display:block;width:26px;height:2px;background:#fff;transition:transform .3s ease,opacity .3s ease;"></span>
-        <span data-bl="3" style="display:block;width:26px;height:2px;background:#fff;transition:transform .3s ease,opacity .3s ease;"></span>
-      </button>
+      <button class="burger" data-burger="1" type="button" aria-label="メニュー"><span></span><span></span><span></span></button>
     </div>
-
-    <!-- MOBILE MENU -->
-    <div data-mobile-menu="1" style="display:none;position:fixed;inset:0;z-index:99;background:rgba(6,7,12,0.98);backdrop-filter:blur(10px);flex-direction:column;padding:104px 26px 44px;overflow-y:auto;font-family:'Zen Kaku Gothic New',sans-serif;">
-      <a data-mlink="1" href="about.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">会社案内</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">About</span></a>
-      <a data-mlink="1" href="services.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">事業内容</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Services</span></a>
-      <a data-mlink="1" href="member.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">メンバー</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Member</span></a>
-      <a data-mlink="1" href="news.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">ニュース</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">News</span></a>
-      <a data-mlink="1" href="partner.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">パートナー募集</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Partner</span></a>
-      <a data-mlink="1" href="company.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">会社概要</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Company</span></a>
-      <a data-mlink="1" href="downloads.html" style="display:flex;align-items:baseline;gap:12px;padding:19px 2px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#fff;font-size:19px;letter-spacing:0.04em;"><span data-lang="ja">お役立ち資料</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Downloads</span></a>
-      <a data-mlink="1" href="contact.html" style="margin-top:28px;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;color:#fff;background:#004e91;padding:17px 28px;border-radius:1px;font-size:16px;letter-spacing:0.06em;"><span data-lang="ja">お問い合わせ</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Contact</span><span style="font-size:17px;">→</span></a>
-      <div style="display:flex;align-items:center;gap:12px;margin-top:30px;">
-        <button data-lang-btn="ja" type="button" style="background:none;border:none;cursor:pointer;font-family:'Zen Kaku Gothic New',sans-serif;font-size:15px;letter-spacing:0.04em;color:rgba(255,255,255,0.55);padding:4px 4px;">JA</button>
-        <span style="color:rgba(255,255,255,0.3);">/</span>
-        <button data-lang-btn="en" type="button" style="background:none;border:none;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;font-size:16px;letter-spacing:0.06em;color:rgba(255,255,255,0.55);padding:4px 4px;">EN</button>
-      </div>
+    <div class="mmenu" data-mobile-menu="1">
+      <a data-mlink="1" href="about.html"><span data-lang="ja">会社案内</span><span class="en" data-lang="en" style="display:none;">About</span></a>
+      <a data-mlink="1" href="services.html"><span data-lang="ja">事業内容</span><span class="en" data-lang="en" style="display:none;">Services</span></a>
+      <a data-mlink="1" href="member.html"><span data-lang="ja">メンバー</span><span class="en" data-lang="en" style="display:none;">Member</span></a>
+      <a data-mlink="1" href="news.html"><span data-lang="ja">ニュース</span><span class="en" data-lang="en" style="display:none;">News</span></a>
+      <a data-mlink="1" href="partner.html"><span data-lang="ja">パートナー募集</span><span class="en" data-lang="en" style="display:none;">Partner</span></a>
+      <a data-mlink="1" href="company.html"><span data-lang="ja">会社概要</span><span class="en" data-lang="en" style="display:none;">Company</span></a>
+      <a data-mlink="1" href="downloads.html"><span data-lang="ja">お役立ち資料</span><span class="en" data-lang="en" style="display:none;">Downloads</span></a>
+      <a class="mmenu__cta" data-mlink="1" href="contact.html"><span data-lang="ja">お問い合わせ</span><span class="en" data-lang="en" style="display:none;">Contact</span></a>
+      <div class="mmenu__lang"><button data-lang-btn="ja" type="button">JA</button><button data-lang-btn="en" type="button">EN</button></div>
     </div>
   </header>
 
-  <!-- PAGE HEADER -->
-  <section style="position:relative;min-height:54vh;display:flex;align-items:flex-end;background:#06070c;background-image:radial-gradient(60% 80% at 18% 10%,rgba(0,78,145,0.42) 0%,transparent 55%),radial-gradient(52% 70% at 90% 90%,rgba(190,175,193,0.2) 0%,transparent 55%),linear-gradient(180deg,#0a0b12 0%,#120c10 60%,#000000 100%);color:#fff;overflow:hidden;">
-    <div style="position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(190,175,193,0.5) 1px,transparent 1.4px);background-size:46px 46px;opacity:0.1;"></div>
-    <div style="position:relative;max-width:1280px;width:100%;margin:0 auto;padding:150px 32px 70px;">
-      <div style="display:flex;align-items:baseline;gap:18px;">
-        <span style="font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:clamp(38px,4.8vw,64px);color:#fff;line-height:1;letter-spacing:0.04em;">メンバー</span>
-        <span style="font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:15px;letter-spacing:0.24em;color:#beafc1;">— MEMBER</span>
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="phero">
+    <div class="phero__inner">
+      <div class="phero__row">
+        <span class="phero__jp"><span data-lang="ja">メンバー</span><span class="en" data-lang="en" style="display:none;">Member</span></span>
+        <span class="phero__en">Member</span>
       </div>
-      <p style="margin:24px 0 0;max-width:660px;font-size:16px;color:#cdc7cc;line-height:2;"><span data-lang="ja">資金調達・M&amp;A・営業・経営の最前線を歩んできた、Huchaの経営陣と顧問。</span><span data-lang="en" style="display:none;">The leadership and advisors of Hucha, drawn from the front lines of fundraising, M&amp;A, sales and management.</span></p>
+      <p class="phero__lead"><span data-lang="ja">資金調達・M&amp;A・営業・経営の最前線を歩んできた、Huchaの経営陣と顧問。</span><span class="en" data-lang="en" style="display:none;">The leadership and advisors of Hucha, drawn from the front lines of fundraising, M&amp;A, sales and management.</span></p>
     </div>
   </section>
 
-  <!-- MEMBERS -->
-  <section style="max-width:1180px;margin:0 auto;padding:104px 32px 40px;">
-    <div data-r="two" style="display:grid;grid-template-columns:repeat(2,1fr);gap:24px;">
-        <div data-reveal="1" style="background:#fff;border:1px solid #e6ebf2;border-radius:16px;padding:32px 34px;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s ease,border-color .3s ease;" onMouseOver="this.style.transform='translateY(-5px)';this.style.boxShadow='0 22px 48px -22px rgba(0,78,145,0.4)';this.style.borderColor='#cdd9ea'" onMouseOut="this.style.transform='none';this.style.boxShadow='none';this.style.borderColor='#e6ebf2'">
-          <div style="display:flex;align-items:center;gap:20px;">
-            <div style="width:96px;height:96px;border-radius:50%;overflow:hidden;flex-shrink:0;background:#0c1020;box-shadow:0 0 0 1px #e6ebf2,0 8px 20px -10px rgba(0,78,145,0.35);"><img src="assets/member/image2.png" alt="前田 祐樹" style="width:100%;height:100%;display:block;object-fit:cover;border-radius:50%;"></div>
-            <div>
-              <div style="font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:11.5px;letter-spacing:0.14em;color:#004e91;"><span data-lang="ja">代表取締役社長 / CEO</span><span data-lang="en" style="display:none;">President &amp; CEO</span></div>
-              <div style="margin-top:7px;font-size:23px;font-weight:700;letter-spacing:0.02em;line-height:1.2;">前田 祐樹</div>
-              <div style="margin-top:3px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:13px;color:#9aa6b6;letter-spacing:0.04em;">Yuki Maeda</div>
-            </div>
-          </div>
-          <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;">
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">株式会社宮古新報　取締役</span>
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">有限会社昭和不動産　取締役CSO</span>
-          </div>
-          <p style="margin:18px 0 0;font-size:13px;color:#4a4540;line-height:1.95;"><span data-lang="ja">2015年に起業し、2年で売上20億円の営業会社を経営した後、金融業界に軸を移し、資金調達を約30億円実施。その後はIFAや不動産投資の販売を経て現在に至る。当社創業後も約20億円の資金運用案件の調達を実施し、宮古新報と昭和不動産の取締役に就任。</span><span data-lang="en" style="display:none;">Founded a sales company in 2015 and grew it to ¥2.0B in revenue within two years, then moved into finance, raising roughly ¥3.0B in capital. After working in IFA and real-estate investment sales, he founded Hucha. He has since raised some ¥2.0B in fund-management deals and serves as a director of Miyako Shimpo and Showa Real Estate.</span></p>
-        </div>
-        <div data-reveal="1" style="background:#fff;border:1px solid #e6ebf2;border-radius:16px;padding:32px 34px;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s ease,border-color .3s ease;" onMouseOver="this.style.transform='translateY(-5px)';this.style.boxShadow='0 22px 48px -22px rgba(0,78,145,0.4)';this.style.borderColor='#cdd9ea'" onMouseOut="this.style.transform='none';this.style.boxShadow='none';this.style.borderColor='#e6ebf2'">
-          <div style="display:flex;align-items:center;gap:20px;">
-            <div style="width:96px;height:96px;border-radius:50%;overflow:hidden;flex-shrink:0;background:#0c1020;box-shadow:0 0 0 1px #e6ebf2,0 8px 20px -10px rgba(0,78,145,0.35);"><img src="assets/member/image3.jpeg" alt="川本 航平" style="width:100%;height:100%;display:block;object-fit:cover;border-radius:50%;"></div>
-            <div>
-              <div style="font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:11.5px;letter-spacing:0.14em;color:#004e91;"><span data-lang="ja">取締役副社長 / COO</span><span data-lang="en" style="display:none;">Vice President &amp; COO</span></div>
-              <div style="margin-top:7px;font-size:23px;font-weight:700;letter-spacing:0.02em;line-height:1.2;">川本 航平</div>
-              <div style="margin-top:3px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:13px;color:#9aa6b6;letter-spacing:0.04em;">Kohei Kawamoto</div>
-            </div>
-          </div>
-          <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;">
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">株式会社宮古新報　取締役</span>
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">有限会社昭和不動産　取締役COO</span>
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">株式会社GCT　代表取締役</span>
-          </div>
-          <p style="margin:18px 0 0;font-size:13px;color:#4a4540;line-height:1.95;"><span data-lang="ja">2020年に教育研修会社を起業後、パソナグループの地方創生会社と博報堂プロダクツとの業務提携を通じて研修拡販に従事。その他、外資企業の日本誘致や大手金融機関とのブロックチェーン導入の実証実験等のコンサルティング業務をPMOとして実施し、現在に至る。2025年度から代表前田と本格的に資金調達業務を開始し、当年は合計5億円を調達。</span><span data-lang="en" style="display:none;">After founding an education &amp; training company in 2020, he drove training sales through partnerships with a Pasona Group regional-revitalization firm and Hakuhodo Products. He has led consulting as PMO — attracting foreign firms to Japan and running blockchain PoCs with major financial institutions. From FY2025 he began full-scale fundraising with CEO Maeda, raising ¥500M that year.</span></p>
-        </div>
-        <div data-reveal="1" style="background:#fff;border:1px solid #e6ebf2;border-radius:16px;padding:32px 34px;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s ease,border-color .3s ease;" onMouseOver="this.style.transform='translateY(-5px)';this.style.boxShadow='0 22px 48px -22px rgba(0,78,145,0.4)';this.style.borderColor='#cdd9ea'" onMouseOut="this.style.transform='none';this.style.boxShadow='none';this.style.borderColor='#e6ebf2'">
-          <div style="display:flex;align-items:center;gap:20px;">
-            <div style="width:96px;height:96px;border-radius:50%;overflow:hidden;flex-shrink:0;background:#0c1020;box-shadow:0 0 0 1px #e6ebf2,0 8px 20px -10px rgba(0,78,145,0.35);"><img src="assets/member/image4.jpeg" alt="Nick Barua" style="width:100%;height:100%;display:block;object-fit:cover;border-radius:50%;"></div>
-            <div>
-              <div style="font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:11.5px;letter-spacing:0.14em;color:#004e91;"><span data-lang="ja">会長</span><span data-lang="en" style="display:none;">Chairman</span></div>
-              <div style="margin-top:7px;font-size:23px;font-weight:700;letter-spacing:0.02em;line-height:1.2;">Nick Barua</div>
-              <div style="margin-top:3px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:13px;color:#9aa6b6;letter-spacing:0.04em;">Nick Barua</div>
-            </div>
-          </div>
-          <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;">
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">AN Holdings Co　代表取締役会長兼社長</span>
-          </div>
-          <p style="margin:18px 0 0;font-size:13px;color:#4a4540;line-height:1.95;"><span data-lang="ja">イートン校、イエール大、カルテック卒。NASAの科学者、Microsoftを経て、Maxmara Japanの社長として売上を180億から320億円へ成長させた。その後、航空宇宙企業 Swift XI の COO も歴任。最先端技術からラグジュアリーまで対極の産業を渡り歩いた実績と世界的な政財界人脈を保持。現在は国内外の大学で客員教授として教鞭を執る傍ら、世界的企業の顧問として科学的知見と実務を融合。企業の非連続な成長と資金調達を牽引するグローバルリーダーである。</span><span data-lang="en" style="display:none;">Graduate of Eton, Yale and Caltech. After a career as a NASA scientist and at Microsoft, as President of Max Mara Japan he grew revenue from ¥18.0B to ¥32.0B, then served as COO of aerospace firm Swift XI. With a record spanning industries from cutting-edge technology to luxury and a global network across politics and business, he now teaches as a visiting professor in Japan and abroad while advising world-class companies — a global leader driving discontinuous growth and capital raising.</span></p>
-        </div>
-        <div data-reveal="1" style="background:#fff;border:1px solid #e6ebf2;border-radius:16px;padding:32px 34px;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s ease,border-color .3s ease;" onMouseOver="this.style.transform='translateY(-5px)';this.style.boxShadow='0 22px 48px -22px rgba(0,78,145,0.4)';this.style.borderColor='#cdd9ea'" onMouseOut="this.style.transform='none';this.style.boxShadow='none';this.style.borderColor='#e6ebf2'">
-          <div style="display:flex;align-items:center;gap:20px;">
-            <div style="width:96px;height:96px;border-radius:50%;overflow:hidden;flex-shrink:0;background:#0c1020;box-shadow:0 0 0 1px #e6ebf2,0 8px 20px -10px rgba(0,78,145,0.35);"><img src="assets/member/image5.jpeg" alt="森沢 雄太" style="width:100%;height:100%;display:block;object-fit:cover;border-radius:50%;"></div>
-            <div>
-              <div style="font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:11.5px;letter-spacing:0.14em;color:#004e91;"><span data-lang="ja">経営顧問</span><span data-lang="en" style="display:none;">Management Advisor</span></div>
-              <div style="margin-top:7px;font-size:23px;font-weight:700;letter-spacing:0.02em;line-height:1.2;">森沢 雄太</div>
-              <div style="margin-top:3px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:13px;color:#9aa6b6;letter-spacing:0.04em;">Yuta Morisawa</div>
-            </div>
-          </div>
-          <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;">
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">合同会社M&amp;Aプレップ　代表社員</span>
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">株式会社企業経営支援機構　代表取締役</span>
-              <span style="font-size:12px;color:#4a5563;background:#eef3fa;border:1px solid #dce6f1;border-radius:6px;padding:5px 12px;">一般社団法人M&amp;Aセカンドオピニオン協会　代表</span>
-          </div>
-          <p style="margin:18px 0 0;font-size:13px;color:#4a4540;line-height:1.95;"><span data-lang="ja">外資系銀行でのウェルスマネジメント業務を経て、2012年に株式会社日本M&amp;Aセンターに入社。その後、事業承継相談数5,000件超・アドバイザリー件数500件超・M&amp;A成約組数160組超を実現し、同社で個人成績トップの成績を樹立。2018年には株式会社日本投資ファンドの立ち上げに参画。現在ではM&amp;A仲介、投資ファンド各社のコンサルティング、売却希望オーナーの売却準備やアドバイザー選定をサポートする業務に従事している。</span><span data-lang="en" style="display:none;">After wealth-management work at a foreign bank, he joined Nihon M&amp;A Center in 2012, achieving 5,000+ succession consultations, 500+ advisory engagements and 160+ closed M&amp;A deals — the firm's top individual performer. In 2018 he helped launch Japan Investment Fund. Today he supports M&amp;A intermediation, consulting for investment funds, and sellers preparing for sale and selecting advisors.</span></p>
-        </div>
-    </div>
-  </section>
+  <!-- ===== MEMBERS ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Leadership &amp; Advisors</span>
+        <h2 class="sec-title"><span data-lang="ja">Huchaの参謀</span><span class="en" data-lang="en" style="display:none;">Our strategists</span></h2>
+        <hr class="rule">
+      </div>
+      <div class="grid-2 reveal">
 
-  <!-- CTA -->
-  <section style="position:relative;margin-top:80px;background:#000000;background-image:radial-gradient(70% 120% at 50% 0%,rgba(0,78,145,0.5) 0%,transparent 60%),radial-gradient(60% 100% at 80% 100%,rgba(190,175,193,0.24) 0%,transparent 60%),linear-gradient(160deg,#0c1020 0%,#000000 80%);color:#fff;overflow:hidden;">
-    <div style="max-width:1280px;margin:0 auto;padding:120px 32px;text-align:center;">
-      <div data-reveal="1" style="max-width:680px;margin:0 auto;">
-        <div style="font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:clamp(28px,3.6vw,46px);color:#fff;line-height:1.3;letter-spacing:0.02em;"><span data-lang="ja">私たちと、成功を掴むまで。</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">With us, until success is in hand.</span></div>
-        <a href="contact.html" style="display:inline-flex;align-items:center;gap:12px;margin-top:34px;font-size:15px;letter-spacing:0.04em;color:#fff;background:#004e91;padding:18px 46px;border-radius:1px;text-decoration:none;" onMouseOver="this.style.background='#0061b3'" onMouseOut="this.style.background='#004e91'"><span data-lang="ja">お問い合わせへ</span><span data-lang="en" style="display:none;">Contact us</span> <span style="font-size:17px;">→</span></a>
+        <!-- 前田 祐樹 -->
+        <div class="mbio">
+          <div class="mbio__head">
+            <div class="mbio__avatar"><img src="assets/member/image2.png" alt="前田 祐樹"></div>
+            <div>
+              <div class="mbio__role"><span data-lang="ja">代表取締役社長 / CEO</span><span class="en" data-lang="en" style="display:none;">President &amp; CEO</span></div>
+              <div class="mbio__name">前田 祐樹</div>
+              <div class="mbio__en">Yuki Maeda</div>
+            </div>
+          </div>
+          <div class="mbio__tags">
+            <span class="mbio__tag">株式会社宮古新報　取締役</span>
+            <span class="mbio__tag">有限会社昭和不動産　取締役CSO</span>
+          </div>
+          <p class="mbio__p"><span data-lang="ja">2015年に起業し、2年で売上20億円の営業会社を経営した後、金融業界に軸を移し、資金調達を約30億円実施。その後はIFAや不動産投資の販売を経て現在に至る。当社創業後も約20億円の資金運用案件の調達を実施し、宮古新報と昭和不動産の取締役に就任。</span><span class="en" data-lang="en" style="display:none;">Founded a sales company in 2015 and grew it to ¥2.0B in revenue within two years, then moved into finance, raising roughly ¥3.0B in capital. After working in IFA and real-estate investment sales, he founded Hucha. He has since raised some ¥2.0B in fund-management deals and serves as a director of Miyako Shimpo and Showa Real Estate.</span></p>
+        </div>
+
+        <!-- 川本 航平 -->
+        <div class="mbio">
+          <div class="mbio__head">
+            <div class="mbio__avatar"><img src="assets/member/image3.jpeg" alt="川本 航平"></div>
+            <div>
+              <div class="mbio__role"><span data-lang="ja">取締役副社長 / COO</span><span class="en" data-lang="en" style="display:none;">Vice President &amp; COO</span></div>
+              <div class="mbio__name">川本 航平</div>
+              <div class="mbio__en">Kohei Kawamoto</div>
+            </div>
+          </div>
+          <div class="mbio__tags">
+            <span class="mbio__tag">株式会社宮古新報　取締役</span>
+            <span class="mbio__tag">有限会社昭和不動産　取締役COO</span>
+            <span class="mbio__tag">株式会社GCT　代表取締役</span>
+          </div>
+          <p class="mbio__p"><span data-lang="ja">2020年に教育研修会社を起業後、パソナグループの地方創生会社と博報堂プロダクツとの業務提携を通じて研修拡販に従事。その他、外資企業の日本誘致や大手金融機関とのブロックチェーン導入の実証実験等のコンサルティング業務をPMOとして実施し、現在に至る。2025年度から代表前田と本格的に資金調達業務を開始し、当年は合計5億円を調達。</span><span class="en" data-lang="en" style="display:none;">After founding an education &amp; training company in 2020, he drove training sales through partnerships with a Pasona Group regional-revitalization firm and Hakuhodo Products. He has led consulting as PMO — attracting foreign firms to Japan and running blockchain PoCs with major financial institutions. From FY2025 he began full-scale fundraising with CEO Maeda, raising ¥500M that year.</span></p>
+        </div>
+
+        <!-- Nick Barua -->
+        <div class="mbio">
+          <div class="mbio__head">
+            <div class="mbio__avatar"><img src="assets/member/image4.jpeg" alt="Nick Barua"></div>
+            <div>
+              <div class="mbio__role"><span data-lang="ja">会長</span><span class="en" data-lang="en" style="display:none;">Chairman</span></div>
+              <div class="mbio__name">Nick Barua</div>
+              <div class="mbio__en">Nick Barua</div>
+            </div>
+          </div>
+          <div class="mbio__tags">
+            <span class="mbio__tag">AN Holdings Co　代表取締役会長兼社長</span>
+          </div>
+          <p class="mbio__p"><span data-lang="ja">イートン校、イエール大、カルテック卒。NASAの科学者、Microsoftを経て、Maxmara Japanの社長として売上を180億から320億円へ成長させた。その後、航空宇宙企業 Swift XI の COO も歴任。最先端技術からラグジュアリーまで対極の産業を渡り歩いた実績と世界的な政財界人脈を保持。現在は国内外の大学で客員教授として教鞭を執る傍ら、世界的企業の顧問として科学的知見と実務を融合。企業の非連続な成長と資金調達を牽引するグローバルリーダーである。</span><span class="en" data-lang="en" style="display:none;">Graduate of Eton, Yale and Caltech. After a career as a NASA scientist and at Microsoft, as President of Max Mara Japan he grew revenue from ¥18.0B to ¥32.0B, then served as COO of aerospace firm Swift XI. With a record spanning industries from cutting-edge technology to luxury and a global network across politics and business, he now teaches as a visiting professor in Japan and abroad while advising world-class companies — a global leader driving discontinuous growth and capital raising.</span></p>
+        </div>
+
+        <!-- 森沢 雄太 -->
+        <div class="mbio">
+          <div class="mbio__head">
+            <div class="mbio__avatar"><img src="assets/member/image5.jpeg" alt="森沢 雄太"></div>
+            <div>
+              <div class="mbio__role"><span data-lang="ja">経営顧問</span><span class="en" data-lang="en" style="display:none;">Management Advisor</span></div>
+              <div class="mbio__name">森沢 雄太</div>
+              <div class="mbio__en">Yuta Morisawa</div>
+            </div>
+          </div>
+          <div class="mbio__tags">
+            <span class="mbio__tag">合同会社M&amp;Aプレップ　代表社員</span>
+            <span class="mbio__tag">株式会社企業経営支援機構　代表取締役</span>
+            <span class="mbio__tag">一般社団法人M&amp;Aセカンドオピニオン協会　代表</span>
+          </div>
+          <p class="mbio__p"><span data-lang="ja">外資系銀行でのウェルスマネジメント業務を経て、2012年に株式会社日本M&amp;Aセンターに入社。その後、事業承継相談数5,000件超・アドバイザリー件数500件超・M&amp;A成約組数160組超を実現し、同社で個人成績トップの成績を樹立。2018年には株式会社日本投資ファンドの立ち上げに参画。現在ではM&amp;A仲介、投資ファンド各社のコンサルティング、売却希望オーナーの売却準備やアドバイザー選定をサポートする業務に従事している。</span><span class="en" data-lang="en" style="display:none;">After wealth-management work at a foreign bank, he joined Nihon M&amp;A Center in 2012, achieving 5,000+ succession consultations, 500+ advisory engagements and 160+ closed M&amp;A deals — the firm's top individual performer. In 2018 he helped launch Japan Investment Fund. Today he supports M&amp;A intermediation, consulting for investment funds, and sellers preparing for sale and selecting advisors.</span></p>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ===== SITE FOOTER ===== -->
-  <footer style="background:#000000;color:#9a948f;font-family:'Zen Kaku Gothic New',sans-serif;">
-    <div style="max-width:1280px;margin:0 auto;padding:74px 32px 40px;">
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:48px;border-bottom:1px solid #221815;padding-bottom:44px;">
-        <div style="max-width:360px;">
-          <img src="assets/logo-white.png" alt="Hucha" style="height:34px;width:auto;display:block;">
-          <p style="margin:18px 0 0;font-size:13.5px;color:#7e7872;line-height:1.95;"><span data-lang="ja">常に、経営者の影武者であること。<br>成果報酬型で事業成功を伴走支援します。</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;font-size:14.5px;">Always the strategist in the shadows of management — performance-based partners committed to your success.</span></p>
-          <a href="contact.html" style="display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:13.5px;letter-spacing:0.04em;color:#fff;border:1px solid #3a3330;padding:12px 24px;border-radius:1px;text-decoration:none;" onMouseOver="this.style.borderColor='#004e91';this.style.background='#004e91'" onMouseOut="this.style.borderColor='#3a3330';this.style.background='transparent'"><span data-lang="ja">お問い合わせ →</span><span data-lang="en" style="display:none;">Contact →</span></a>
+  <!-- ===== CTA ===== -->
+  <section class="section section--deep">
+    <div class="wrap cta reveal">
+      <div class="cta__t"><span data-lang="ja">私たちと、成功を掴むまで。</span><span class="en" data-lang="en" style="display:none;">With us, until success is in hand.</span></div>
+      <p class="cta__d"><span data-lang="ja">事業の悩み、相続・決算対策、営業・広告・財務のご相談まで。</span><span class="en" data-lang="en" style="display:none;">From business concerns to inheritance, tax, sales, advertising and finance.</span></p>
+      <a href="contact.html" class="btn btn--on-dark cta__btn"><span data-lang="ja">お問い合わせへ</span><span class="en" data-lang="en" style="display:none;">Contact us</span> <span class="ar">→</span></a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="ft">
+    <div class="ft__inner">
+      <div class="ft__top">
+        <div class="ft__brand">
+          <img src="assets/logo-white.png" alt="Hucha">
+          <p class="ft__tag"><span data-lang="ja">常に、経営者の影武者であること。<br>成果報酬型で事業成功を伴走支援します。</span><span class="en" data-lang="en" style="display:none;">Always the strategist in the shadows of management — performance-based partners committed to your success.</span></p>
+          <a href="contact.html" class="btn btn--ghost-dark" style="margin-top:22px;"><span data-lang="ja">お問い合わせ</span><span class="en" data-lang="en" style="display:none;">Contact</span> <span class="ar">→</span></a>
         </div>
-        <div style="display:flex;gap:56px;flex-wrap:wrap;">
+        <div class="ft__cols">
           <div>
-            <div style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:#beafc1;letter-spacing:0.18em;margin-bottom:16px;">SITEMAP</div>
-            <div style="display:flex;flex-direction:column;gap:11px;">
-              <a href="index.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">ホーム</span><span data-lang="en" style="display:none;">Home</span></a>
-              <a href="about.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">会社案内</span><span data-lang="en" style="display:none;">About</span></a>
-              <a href="services.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">事業内容</span><span data-lang="en" style="display:none;">Services</span></a>
-              <a href="member.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">メンバー</span><span data-lang="en" style="display:none;">Member</span></a>
-              <a href="news.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">ニュース</span><span data-lang="en" style="display:none;">News</span></a>
+            <div class="ft__h">Sitemap</div>
+            <div class="ft__list">
+              <a href="index.html"><span data-lang="ja">ホーム</span><span class="en" data-lang="en" style="display:none;">Home</span></a>
+              <a href="about.html"><span data-lang="ja">会社案内</span><span class="en" data-lang="en" style="display:none;">About</span></a>
+              <a href="services.html"><span data-lang="ja">事業内容</span><span class="en" data-lang="en" style="display:none;">Services</span></a>
+              <a href="member.html"><span data-lang="ja">メンバー</span><span class="en" data-lang="en" style="display:none;">Member</span></a>
+              <a href="news.html"><span data-lang="ja">ニュース</span><span class="en" data-lang="en" style="display:none;">News</span></a>
             </div>
           </div>
           <div>
-            <div style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:#beafc1;letter-spacing:0.18em;margin-bottom:16px;">&nbsp;</div>
-            <div style="display:flex;flex-direction:column;gap:11px;">
-              <a href="partner.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">パートナー募集</span><span data-lang="en" style="display:none;">Partner</span></a>
-              <a href="company.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">会社概要</span><span data-lang="en" style="display:none;">Company</span></a>
-              <a href="contact.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">お問い合わせ</span><span data-lang="en" style="display:none;">Contact</span></a>
-              <a href="privacy.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">プライバシーポリシー</span><span data-lang="en" style="display:none;">Privacy</span></a>
-              <a href="downloads.html" style="font-size:13px;color:#b6b0aa;text-decoration:none;" onMouseOver="this.style.color='#fff'" onMouseOut="this.style.color='#b6b0aa'"><span data-lang="ja">お役立ち資料</span><span data-lang="en" style="display:none;">Downloads</span></a>
+            <div class="ft__h">&nbsp;</div>
+            <div class="ft__list">
+              <a href="partner.html"><span data-lang="ja">パートナー募集</span><span class="en" data-lang="en" style="display:none;">Partner</span></a>
+              <a href="company.html"><span data-lang="ja">会社概要</span><span class="en" data-lang="en" style="display:none;">Company</span></a>
+              <a href="contact.html"><span data-lang="ja">お問い合わせ</span><span class="en" data-lang="en" style="display:none;">Contact</span></a>
+              <a href="privacy.html"><span data-lang="ja">プライバシーポリシー</span><span class="en" data-lang="en" style="display:none;">Privacy</span></a>
+              <a href="downloads.html"><span data-lang="ja">お役立ち資料</span><span class="en" data-lang="en" style="display:none;">Downloads</span></a>
             </div>
           </div>
           <div>
-            <div style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:#beafc1;letter-spacing:0.18em;margin-bottom:16px;">OFFICE</div>
-            <div style="font-size:13px;line-height:2.1;color:#b6b0aa;"><span data-lang="ja">大阪本社 ／ 心斎橋<br>大阪市中央区南船場2-6-21<br>グランビルド心斎橋6F</span><span data-lang="en" style="display:none;font-family:'Hanken Grotesk',sans-serif;">Osaka HQ / Shinsaibashi<br>6F Granbuild Shinsaibashi,<br>2-6-21 Minamisemba, Chuo-ku, Osaka</span></div>
+            <div class="ft__h">Office</div>
+            <div class="ft__office"><span data-lang="ja">大阪本社 ／ 心斎橋<br>大阪市中央区南船場2-6-21<br>グランビルド心斎橋6F</span><span class="en" data-lang="en" style="display:none;">Osaka HQ / Shinsaibashi<br>6F Granbuild Shinsaibashi,<br>2-6-21 Minamisemba, Chuo-ku, Osaka</span></div>
           </div>
         </div>
       </div>
-      <div style="margin-top:26px;font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:#5f5a55;letter-spacing:0.04em;">© 2026 株式会社Hucha. All rights reserved.</div>
+      <div class="ft__copy">© 2026 株式会社Hucha. All rights reserved.</div>
     </div>
   </footer>
 
 </div>
-
 <script src="assets/site.js"></script>
 </body>
 </html>
