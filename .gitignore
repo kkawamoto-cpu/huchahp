@@ -1,0 +1,5 @@
+# FPRロゴはパートナー企業の資産のため公開リポジトリに置かない。
+# Google Drive の既存 pptx から抽出して配置する（CLAUDE.md 参照）。
+tools/slides/fpr.png
+# FPRロゴを埋め込む成果物も同様に置かない
+tools/slides/リアルアフィ稼働マニュアルテンプレート.pptx

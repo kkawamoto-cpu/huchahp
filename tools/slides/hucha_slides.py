@@ -252,6 +252,67 @@ class Deck:
         rows = (len(items) + cols - 1) // cols
         return y + rows * (h + gap)
 
+    def chips(self, s, y, items, h=0.40, gap=0.12, size=10, ink=INK, line=LINE,
+              fill=WHITE):
+        """横一列のチップ（キーワード・否認条件などの並列表示）"""
+        n = len(items)
+        w = (CW - gap * (n - 1)) / n
+        for i, it in enumerate(items):
+            cx = M + i * (w + gap)
+            self.box(s, cx, y, w, h, fill=fill, line=line, lw=0.7)
+            self.txt(s, cx + 0.05, y, w - 0.1, h, it, size=size, color=ink,
+                     align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+        return y + h + 0.14
+
+    def script_box(self, s, y, label, lines, h=None):
+        """トークスクリプト：ブルーのラベル＋グレーの本文ボックス"""
+        lw = text_w(label, 11) + 0.5
+        self.box(s, M, y, lw, 0.34, fill=BLUE)
+        self.txt(s, M, y, lw, 0.34, label, size=11, bold=True, color=WHITE,
+                 align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+        bh = h or (0.29 * len(lines) + 0.28)
+        self.box(s, M, y + 0.40, CW, bh, fill=FILL, line=LINE, lw=0.7)
+        self.txt(s, M + 0.24, y + 0.40, CW - 0.48, bh, lines, size=11, color=INK,
+                 space=1.45, anchor=MSO_ANCHOR.MIDDLE)
+        return y + 0.40 + bh + 0.14
+
+    def steps(self, s, y, items, h=1.24, label='STEP'):
+        """STEPカード（ブルーの見出し帯＋枠線ボックス）。items=[(小見出し, 本文)]"""
+        n = len(items)
+        gap = 0.22
+        w = (CW - gap * (n - 1)) / n
+        for i, (t, d) in enumerate(items):
+            x = M + i * (w + gap)
+            self.box(s, x, y, w, 0.38, fill=BLUE)
+            self.txt(s, x, y, w, 0.38, f'{label} {i + 1}', size=11.5, bold=True,
+                     color=WHITE, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE,
+                     font=EN)
+            self.box(s, x, y + 0.38, w, h, fill=WHITE, line=LINE, lw=0.8)
+            self.txt(s, x + 0.12, y + 0.54, w - 0.24, 0.30, t, size=12, bold=True,
+                     color=BLUE, align=PP_ALIGN.CENTER)
+            self.txt(s, x + 0.14, y + 0.92, w - 0.28, h - 0.60, d, size=9.5, color=INK,
+                     align=PP_ALIGN.CENTER, space=1.35)
+        return y + 0.38 + h + 0.20
+
+    def qa(self, s, y, items, h=0.78, gap=0.84):
+        """Q&Aブロック（Qはブルー、Aは藤色のバッジ）"""
+        for q, a in items:
+            self.box(s, M, y, CW, h, fill=WHITE, line=LINE, lw=0.7)
+            self.box(s, M + 0.18, y + 0.13, 0.34, 0.28, fill=BLUE)
+            self.txt(s, M + 0.18, y + 0.13, 0.34, 0.28, 'Q', size=11, bold=True,
+                     color=WHITE, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE,
+                     font=EN)
+            self.txt(s, M + 0.66, y + 0.13, CW - 0.9, 0.28, q, size=12, bold=True,
+                     color=INK, anchor=MSO_ANCHOR.MIDDLE)
+            self.box(s, M + 0.18, y + 0.46, 0.34, 0.28, fill=MAUVE)
+            self.txt(s, M + 0.18, y + 0.46, 0.34, 0.28, 'A', size=11, bold=True,
+                     color=INK, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE,
+                     font=EN)
+            self.txt(s, M + 0.66, y + 0.44, CW - 0.9, 0.32, a, size=10.5, color=GRAY,
+                     anchor=MSO_ANCHOR.MIDDLE)
+            y += gap
+        return y
+
     def table(self, s, y, colw, rows, rh=0.44, hh=0.40, fs=10, hfs=11,
               x=M, w=CW, head=BLUE, aligns=None, bold_col0=True):
         """表（最大5行×5列）。ヘッダはブルー地・白文字"""
