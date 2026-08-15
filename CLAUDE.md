@@ -38,6 +38,15 @@ CSS・JS・画像。ビルド工程はなく、HTMLを直接編集する。
 - 英数字：**Segoe UI**
 - python-pptx では run ごとに `a:latin` / `a:ea` / `a:cs` の `typeface` を明示指定する
   （`font.name` だけでは日本語字形に反映されない）。
+- **3つに同じフォント名を入れないこと。** 和欧で振り分ける：
+
+  | 要素 | typeface |
+  |---|---|
+  | `a:ea` | Meiryo UI（和文） |
+  | `a:latin` / `a:cs` | Segoe UI（英数字） |
+
+  こうすることで「ANA JCBカード」のように和欧が混在する run でも字種ごとに
+  正しく切り替わる。3つとも Meiryo UI にすると和文中の英数字までMeiryo UIになる。
 
 ## 3. レイアウト・寸法
 
@@ -153,8 +162,23 @@ pdftoppm -png -r 80 deck.pdf page      # 生成された page-NN.png を Read �
 - python-pptx の run テキストに `\n` を入れても段落として扱われず行揃えが崩れる。
   改行は段落に分割すること。
 - 納品は pptx と PDF の両方。
-- LibreOffice 経由のPDFは指定フォントが代替される場合がある。字形を厳密に合わせる必要が
-  あるときは PowerPoint からの書き出しを案内する。
+- この環境には Meiryo UI が無く、LibreOffice が不適切なフォントで代替してPDFの日本語が
+  崩れる。日本語フォントを入れ、Meiryo UI のエイリアスを張ってから変換すること：
+
+  ```bash
+  apt-get install -y fonts-noto-cjk
+  mkdir -p /root/.config/fontconfig && cat > /root/.config/fontconfig/fonts.conf <<'EOF'
+  <?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+  <fontconfig>
+    <match target="pattern"><test name="family"><string>Meiryo UI</string></test>
+      <edit name="family" mode="assign" binding="strong"><string>Noto Sans CJK JP</string></edit></match>
+  </fontconfig>
+  EOF
+  fc-cache -f
+  ```
+
+  pptx側の指定はあくまで Meiryo UI のままで、PowerPoint で開けば正しく表示される。
+  字形を厳密に確認したいときは PowerPoint からの書き出しを案内する。
 
 # 事実確認
 

@@ -99,7 +99,7 @@ class Deck:
         return sp
 
     def txt(self, s, x, y, w, h, lines, size=11, bold=False, color=INK,
-            align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP, font=JP, space=0):
+            align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP, font=None, space=0):
         """lines: str / [str] / [[(text, {overrides}), ...]]  改行は段落に分割される"""
         tb = s.shapes.add_textbox(In(x), In(y), In(w), In(h))
         tf = tb.text_frame
@@ -122,16 +122,18 @@ class Deck:
                 f.size = Pt(ov.get('size', size))
                 f.bold = ov.get('bold', bold)
                 f.color.rgb = ov.get('color', color)
-                fam = ov.get('font', font)
-                f.name = fam
+                # 和文は a:ea（Meiryo UI）、英数字は a:latin / a:cs（Segoe UI）に
+                # 振り分ける。同じ run に和欧が混在しても字形が正しく切り替わる。
+                latin = ov.get('font', font) or EN
+                f.name = latin
                 rPr = r._r.get_or_add_rPr()
                 if ov.get('spc'):
                     rPr.set('spc', str(int(ov['spc'] * 100)))
-                for tag in ('a:latin', 'a:ea', 'a:cs'):
+                for tag, face in (('a:latin', latin), ('a:cs', latin), ('a:ea', JP)):
                     e = rPr.find(qn(tag))
                     if e is None:
                         e = rPr.makeelement(qn(tag), {}); rPr.append(e)
-                    e.set('typeface', fam)
+                    e.set('typeface', face)
         return tb
 
     def logo(self, s, dark=True, x=0.42, y=6.85, w=0.95):
