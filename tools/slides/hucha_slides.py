@@ -64,13 +64,19 @@ def text_w(text, size):
 
 
 class Deck:
-    def __init__(self, total=None, year=2026, logo_dark=None, logo_white=None):
+    def __init__(self, total=None, year=2026, logo_dark=None, logo_white=None,
+                 org='株式会社Hucha', copyright=None):
+        """org / copyright を差し替えると FPR名義（リアルアフィ資料）にも使える。
+        copyright='' でコピーライト行を出さない。"""
         self.prs = Presentation()
         self.prs.slide_width, self.prs.slide_height = In(W), In(H)
         self.blank = self.prs.slide_layouts[6]
         self.total = total
         self.year = year
         self.n = 0
+        self.org = org
+        self.copyright = (f'{year}©  Hucha Co.,Ltd. All Rights Reserved.'
+                          if copyright is None else copyright)
         self.logo_dark = logo_dark or os.path.join(ASSETS, 'logo-dark.png')
         self.logo_white = logo_white or os.path.join(ASSETS, 'logo-white.png')
 
@@ -137,9 +143,9 @@ class Deck:
 
     def footer(self, s, dark=False):
         c = WHITE if dark else GRAY
-        self.txt(s, 0, FOOT_Y + 0.30, W, 0.22,
-                 f'{self.year}©  Hucha Co.,Ltd. All Rights Reserved.',
-                 size=8, color=c, align=PP_ALIGN.CENTER, font=EN)
+        if self.copyright:
+            self.txt(s, 0, FOOT_Y + 0.30, W, 0.22, self.copyright,
+                     size=8, color=c, align=PP_ALIGN.CENTER, font=EN)
         if self.total:
             self.txt(s, W - 2.0, FOOT_Y + 0.30, 1.55, 0.22,
                      f'{self.total}ページ中{self.n}ページ', size=7.5, color=c,
@@ -163,13 +169,14 @@ class Deck:
         if subtitle:
             self.txt(s, M + 0.15, 4.58, 10.5, 0.6, subtitle, size=13, color=GRAY, space=1.4)
         self.logo(s, dark=True, x=M + 0.15, y=5.72, w=1.55)
-        self.txt(s, M + 0.15, 6.35, 4.0, 0.24, '株式会社Hucha', size=10.5, color=INK)
+        if self.org:
+            self.txt(s, M + 0.15, 6.35, 4.0, 0.24, self.org, size=10.5, color=INK)
         if date:
             self.txt(s, W - M - 4.0, 6.35, 4.0, 0.24, date, size=10.5, color=GRAY,
                      align=PP_ALIGN.RIGHT, font=EN)
-        self.txt(s, 0, FOOT_Y + 0.30, W, 0.22,
-                 f'{self.year}©  Hucha Co.,Ltd. All Rights Reserved.',
-                 size=8, color=GRAY, align=PP_ALIGN.CENTER, font=EN)
+        if self.copyright:
+            self.txt(s, 0, FOOT_Y + 0.30, W, 0.22, self.copyright,
+                     size=8, color=GRAY, align=PP_ALIGN.CENTER, font=EN)
         return s
 
     def section(self, no, title, subtitle=None):
