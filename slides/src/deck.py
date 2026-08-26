@@ -120,6 +120,22 @@ def textbox(slide, x, y, w, h, runs, size=9, color=INK, bold=False,
     return tb
 
 
+def _set_end_para_rpr(p, size):
+    """段落末の既定書体。PowerPoint で追記した文字も和欧混植を保つ。"""
+    pPr = p._p
+    end = pPr.find(qn("a:endParaRPr"))
+    if end is None:
+        end = pPr.makeelement(qn("a:endParaRPr"), {})
+        pPr.append(end)
+    end.set("sz", str(int(size * 100)))
+    for tag, face in (("a:latin", FE), ("a:ea", FJ), ("a:cs", FJ)):
+        el = end.find(qn(tag))
+        if el is None:
+            el = end.makeelement(qn(tag), {})
+            end.append(el)
+        el.set("typeface", face)
+
+
 def set_text(tf, runs, size=9, color=INK, bold=False, align=PP_ALIGN.LEFT,
              spacing=1.38, space_after=0):
     if isinstance(runs, str):
@@ -142,6 +158,7 @@ def set_text(tf, runs, size=9, color=INK, bold=False, align=PP_ALIGN.LEFT,
         p.space_before = Pt(0)
         if not parts:
             parts = [("", {})]
+        _set_end_para_rpr(p, size)
         for text, ov in parts:
             r = p.add_run()
             r.text = text
@@ -241,6 +258,37 @@ class Deck:
 
     def save(self, path):
         self.prs.save(path)
+        _retheme_fonts(path)
+
+
+def _retheme_fonts(path):
+    """theme1.xml のフォントスキームを本デッキの書体に合わせる。
+
+    実行時の rPr で書体は指定済みだが、テーマ既定が Calibri／ＭＳ Ｐゴシック の
+    ままだと、追記文字や一部ビューアでフォールバックが起きるため揃えておく。
+    """
+    import zipfile, shutil, re, os
+    tmp = path + ".tmp"
+    with zipfile.ZipFile(path) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if re.match(r"ppt/theme/theme\d+\.xml$", item.filename):
+                x = data.decode("utf-8")
+                for kind in ("majorFont", "minorFont"):
+                    m = re.search(rf"<a:{kind}>.*?</a:{kind}>", x, re.S)
+                    if not m:
+                        continue
+                    blk = m.group(0)
+                    nb = re.sub(r'<a:latin typeface="[^"]*"\s*/>',
+                                f'<a:latin typeface="{FE}"/>', blk, count=1)
+                    nb = re.sub(r'<a:ea typeface="[^"]*"\s*/>',
+                                f'<a:ea typeface="{FJ}"/>', nb, count=1)
+                    nb = re.sub(r'<a:font script="Jpan" typeface="[^"]*"\s*/>',
+                                f'<a:font script="Jpan" typeface="{FJ}"/>', nb, count=1)
+                    x = x.replace(blk, nb, 1)
+                data = x.encode("utf-8")
+            zout.writestr(item, data)
+    shutil.move(tmp, path)
 
 
 # ---------------------------------------------------------------- 高層部品

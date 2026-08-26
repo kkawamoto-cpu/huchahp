@@ -25,7 +25,12 @@ Word 2ファイルの内容を、既存デッキ『AFODS／UFRM 資本政策シ�
 - 本文領域 99.0 〜 366.0 pt／フッタ罫線 370.1 pt
 - 配色：紺 `#004E91`／赤 `#C00000`／本文 `#1A1A1A`／灰 `#666666`
   ／罫線 `#D9D9D9`／淡灰 `#F5F5F5`／淡青 `#EDF2F8`
-- 和文 Meiryo UI／欧文 Segoe UI
+- 書体：和文（日本語）Meiryo UI／欧文（英数字）Segoe UI
+  - 全ランの `a:ea` に Meiryo UI、`a:latin` に Segoe UI を指定
+  - `a:endParaRPr` にも同じ指定を入れ、追記した文字も和欧混植を保つ
+  - `theme1.xml` の majorFont／minorFont と `script="Jpan"` も同じ書体に統一
+  - 同梱PDFはLinux上のLibreOffice出力のため Noto Sans CJK で代替描画されている。
+    Meiryo UI／Segoe UI が入った環境でPPTXを開けば指定どおりに表示される
 
 ## 生成方法
 
